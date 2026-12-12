@@ -1,0 +1,20 @@
+name: ClearVote
+version: '${project.version}'
+main: ru.clearvote.ClearVotePlugin
+api-version: '26.1'
+description: Periodic ground-item cleanup with player voting
+authors: [ClearVote]
+
+commands:
+  clearvote:
+    description: Управление очисткой предметов с голосованием
+    usage: /<command> <vote|start|cancel|reload|set|toggle|status>
+    aliases: [cvote]
+
+permissions:
+  clearvote.admin:
+    description: Управление плагином (start, cancel, reload, set, toggle, status)
+    default: op
+  clearvote.vote:
+    description: Голосование за отмену очистки
+    default: true
