@@ -12,8 +12,7 @@
     <description>Periodic ground-item cleanup with player voting</description>
 
     <properties>
-        <!-- Если сборка не находит API, поправьте версию под вашу сборку ядра (см. репозиторий PaperMC) -->
-        <paper.api.version>26.3-R0.1-SNAPSHOT</paper.api.version>
+        <paper.api.version>[26.3.build,)</paper.api.version>
         <java.version>25</java.version>
         <maven.compiler.release>${java.version}</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -27,7 +26,6 @@
     </repositories>
 
     <dependencies>
-        <!-- Purpur является форком Paper, плагин полностью совместим -->
         <dependency>
             <groupId>io.papermc.paper</groupId>
             <artifactId>paper-api</artifactId>
